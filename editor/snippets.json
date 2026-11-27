@@ -1,0 +1,12 @@
+{
+  "balance_index": {
+    "prefix": "balance_index",
+    "body": "balance_index(${1:items})",
+    "description": "Balance Index \u00b7 Find the first index where the sum of earlier values equals the sum of later values. Return minus one if none exists."
+  },
+  "Import balance_index": {
+    "prefix": "use_balance_index",
+    "body": "use vendor::balance_index::balance_index;",
+    "description": "Import the installed Balance Index module"
+  }
+}
