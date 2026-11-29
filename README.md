@@ -6,6 +6,9 @@ Find the first index where the sum of earlier values equals the sum of later val
 
 Sequence and table processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-balance-index](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-balance-index.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-balance-index)
+
 ## Function
 
 ```blyx
